@@ -1,0 +1,9 @@
+# У репозиторії лише вихідний код прошивок; решта папки курсової не публікується
+/*
+!/firmware/
+!/README.md
+!/.gitignore
+!/.gitattributes
+build/
+*.bin
+*.elf
